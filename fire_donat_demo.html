@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FIRE DONAT — магазин доната</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Arial,sans-serif;background:#10131c;color:#f5f7fb}
+    header{padding:28px 18px;text-align:center;background:linear-gradient(135deg,#ff4b2b,#ff8a00)}
+    h1{margin:0;font-size:34px;letter-spacing:2px}
+    header p{margin:8px 0 0}
+    main{max-width:760px;margin:28px auto;padding:0 16px}
+    .notice,.product{background:#1b2130;border:1px solid #343d50;border-radius:16px;padding:20px;margin-bottom:16px}
+    .notice{color:#d7deeb;line-height:1.5}
+    h2{margin-top:0}
+    .product{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .product p{margin:6px 0 0;color:#aeb8ca}
+    button{border:0;border-radius:10px;background:#ff6a00;color:white;padding:12px 18px;font-size:16px;font-weight:bold}
+    footer{text-align:center;color:#8792a7;padding:24px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>FIRE DONAT</h1>
+    <p>Мой магазин доната</p>
+  </header>
+  <main>
+    <section class="notice">
+      <strong>Добро пожаловать!</strong><br>
+      Это демонстрационная страница магазина FIRE DONAT.
+      Здесь пока нет настоящей оплаты и автоматической выдачи доната.
+    </section>
+    <h2>Товары</h2>
+    <section class="product">
+      <div><strong>Пакет доната — пример</strong><p>Описание и цена будут добавлены позже.</p></div>
+      <button type="button" onclick="alert('Это демонстрация. Покупки пока отключены.')">Скоро</button>
+    </section>
+    <section class="product">
+      <div><strong>Связаться с магазином</strong><p>Добавьте сюда свой Telegram или другой контакт.</p></div>
+    </section>
+  </main>
+  <footer>© FIRE DONAT</footer>
+</body>
+</html>
